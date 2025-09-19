@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+/* .app{
+    width: 100%;
+    height: 100vh;
+    background-color: brown;
+    color: #fff;
+    padding: 15px;
+}
+.parent{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+}
+.sidebar{
+    flex-basis: 20%;
+    height: inherit;
+    background-color: seashell;
+}
+.main{
+    flex-basis: 80%;
+    height: inherit;
+    background-color: violet;
+
+}
+.navbar{
+    width: 100%;
+    height: 15vh;
+    background-color: orange;
+}
+
+.footer{
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(26, 255, 0);
+} */
+
+
+.position-relative{
+    left: 220px;
+}

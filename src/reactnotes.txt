@@ -1,0 +1,949 @@
+
+
+- JavaScript is having advanced tchniques which are divided into 2 types.
+	1.Libraries
+	2.Frameworks
+1.Library:- collection of codes , builtin functions etc.
+	  - having less set of rules.
+	  - with libraries we can build small / moderate applications suc as Netflix , Zomato etc..
+	  - app developed with libraries is faster and efficient in performance.
+	 ex:- Jquery , Reactjs etc...
+
+2.Frameowrks :- collection of libraries , builtin functions .
+	      - having more set of rules.
+ 	      - with framework, we can build huge applications such as banking apps , e-cart apps etc...
+	      - app developed with framworks is quiet slower compared to application developed with libraries.
+	      - ex:- Angular , Vuejs etc...
+
+ReactJS:-
+*********
+- ReactJs is JavaScript library to build user interface(UI).
+- With ReactJs , we can build single page applications(SPA).
+SPA :- It contains only one html page.
+     - Page will not reloaded.
+     - It is modern approach.
+     - it can create only small/moderate application
+     ex:- facebook , insta ,netflix..
+
+
+MPA:- IT contains multiple html pages.
+    - It will reload for every changes.
+    - It is traditional approach.
+    - it is used to create huge applications.
+    - ex:- flipkart , banking applications etc...
+
+- React is free and open-source to use .
+- React is platform independent.
+
+History of React Js:-
+********************
+- React was introduced by facebook in 2011.
+- Jordan walke 
+- react was used internally in facebook with news feed feature.
+-react made it as open-source in 2013.
+
+Important features of React JS:-
+********************************
+- React is faster because of "Virtual DOM(VDOM)".
+- React follows component based architecture.
+- React follows Unidirectional data flow.
+- React can be used as client side rendering as well as server side rendering.
+- React uses HTML-Like structure called as "JSX".
+- React is declarative.
+- React is Write once use anywhere(WOUA).
+- React can be integrate easily with other technologies.
+- ReactJs is used to build web applications.
+- "React Native" is used to build mobile applications.
+
+why react should be used?
+- Rich interface.
+- Code reusability.
+- code stability.
+- large development community support.more than 200k stars in GitHub.
+- React is optimized for fast rendering.
+- JSX increases the performance and efficiency of React Applications.
+
+Installation of React Application:-
+***********************************
+
+step - 1 :- node should be installed
+		- https://nodejs.org/en/download/prebuilt-installer
+		- to check the node version use CLI - "node -v".
+
+step - 2 :- use CLi called create-react-app to install react app globally in the local machine.
+
+		- npm install create-react-app --globally
+
+		- npm init react-app myapp
+		- cd myapp
+		- code . -> to enter into visual studio code
+		- to run react application use command line called "npm start".
+
+- Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
+
+- NPM - Node package manager.
+   - The NPM is a javascript package manager that is used for installing other pre-built node-based applications/modules.
+
+Folder structure of React application:-
+***************************************
+- current version of reactjs is v18.x.
+node-modules:-The node_modules directory is where all the dependancies packages are stored that are used to build and run your react project.
+
+public:-static folder which contains html file,images etc.. ehich is not compiled by web pack.
+
+src:-src is the main react folder.where all the codes will be written. its where all the js files ,css files and other code related to the application present.
+
+package.json:-package. json is a metadata file in a Node. js project that describes the project's dependencies, scripts, configuration, and other details.
+-contains information about the project such as its name, version, author, and license.
+
+package-lock.json:-package-lock. json will ensure that the same versions of packages are installed. It contains the name, dependencies, and locked version of the project. It will check that same versions are installed for the different users so that errors can be prevented .
+
+
+
+Virtual DOM
+***********
+- Virtual DOM is the virtual representation of Real DOM .
+- React updates the state changes in Virtual DOM first and later it wil be updated to Real DOM.
+- Virtual DOM is like a blueprint.
+- Virtual DOM is programming concept where a virtual representation of UI is kept in a memory,
+later synced with Real DOM by library called "ReactDOM" and this process is called as 
+"Reconciliation".
+
+- Updating the Real DOM with Virtual DOM is called as Reconciliation.
+
+advantages of VDOM:-
+********************
+- performance is faster
+- cross-platform compatability.
+- It uses less memory.
+- It is very easy to use.
+- simplifies the development.
+
+Differences between VDOM and Real DOM
+
+		VDOM                             RDOM
+1.It represents virtual UI        1.It represents the actual UI
+2.Dom manipulation is easy        2.DOM manipulation is expensive
+3.less memory consumption         3.more memroy consumption
+4.updates are faster              4.updates are slower
+5.Indirect updates of HTML        5.Direct updates of HTML.
+
+
+JSX :-
+******
+- JSX stands for javascript XML.
+- JSX is a javascript extension which uses to write HTML-like markup in react.
+- JSX uses Babel which is transpiler/compilers which converts higher level javascript into lower level javascript.
+- JSX is not belongs to react but it is recomended to use react.
+- JSX concise the code.
+- JSx is also allow to write properties for an element like html.
+		class - className
+		for   - htmlFor etc...
+		goSlow - camel case
+
+-> actual way of creating an element in recat is,
+- React.createElement(element , attributes , children/content);
+
+
+
+Rules of JSX
+************
+1. All JSX elements must be closed.
+ex:- <img src="" /> , <h1></h1>
+2.If more than one jsx element is used than they should be wrapped inside one parent element.
+ex:- <div>
+	<h1></h1>
+	<p></p>
+	</div>
+
+
+JSX expression:-
+****************
+syntax :- {}
+-JSX expression is represented by curly braces({}) used to call the variable/mathematical
+ expression inside the JSX elemnts.
+ ex:- 
+		let x = 1000;
+  let y = 2000;
+  let username = "Laxman"
+ 		<h1>{x+y}</h1>
+      <h1>{username}</h1>
+
+
+COMPONENTS:-
+************
+- components are a files which contains its own markup and logics.
+- components can be reuse.
+- component logics can be exchanged by using import and export keywords.
+
+Note:- - name of the component should be always start with capital letter.
+- extension of components must be either .js/.jsx.
+
+components are of two types:-
+*****************************
+1.class based component(CBC)
+2.functional based component(FBC)
+
+1.class based components(CBC):-
+-CBC are nothing bus javascript es6 classes.
+- CBC are "stateful" components
+- syntax :-     class App extends React.Component{
+							render(){
+								return(
+									<h1>Header</h1>
+								)
+							}
+					}
+			export default App;
+
+
+
+2.Functional Based compponent(FBC):-
+- FBC are just like a javascript functions.
+- FBC are called as stateless components untill React version 16.8.
+- after 16.8 version react introduce HOOKS concept in FBC.
+- aftyer the hooks FBc becomes statefull compoents.
+
+synatax:- function App(){
+			return(
+				<h1>Header</h1>
+			)
+			};
+
+- arrow functions
+                     const App = () =>{
+                     	return (
+                     		<h1>Header</h1>
+                     	)
+                     }
+
+How to call a components:-
+- <App/>
+-<App></App>
+
+component composition:-component composition in react is a technique for building UI by combining smaller , reusable components.
+
+difference between CBC & FBC
+
+FBC:-
+-FBC are normal JavaScript functions.
+-FBC is stateless components
+-there is no render method
+-FBC having Hooks
+-FBC doesn't have lifecycle
+
+
+CBC:-
+- CBC are normal JavaScript es6 classes.
+- CBC are stateful components.
+- CBC mandatorily have render method.
+- CBC doesn't have hooks
+- CBC having lifecycles.
+
+comments :-
+************
+- comment in html  <!-- comments to be done -->
+- comment in css   /* commets to be done */
+- comments in javascript 1.single line comment -  //
+						 2.multiline comment - /*comments*/
+
+- comments in react 1.single line comment - //
+					2.multiline comment in react - {/*comments */}
+
+Iterating arrays in the components.
+***********************************
+-by using loops
+- by using map method
+
+- by using map method we can iterate the arrays in the component
+- map() :- map is a higher order method which copies all the values of an array and returns one more new array.
+
+List & keys:-
+**************
+list :-Lists are used to display data in an ordered format and mainly used to display menus on websites. 
+-In React, Lists can be created in a similar way as we create lists in JavaScript. 
+-The map() function is used for traversing the lists. 
+
+key:-A key is a unique identifier
+-In React, it is used to identify which items have changed, updated, or deleted from the Lists.
+-It is useful when we dynamically created components or when the users alter the lists.
+
+example:- const stringLists = [ 'Peter', 'Sachin', 'Kevin', 'Dhoni', 'Alisa' ];   
+    
+const updatedLists = stringLists.map((strList)=>{   
+    <li key={strList.id}> {strList} </li>;   
+});   
+
+
+Fragments:- The fragment is a feature that lets developers group multiple elements without adding extra nodes to the DOM
+***********
+-Fragments allow developers to return multiple elements from a component without wrapping them in a parent element. This helps keep the DOM structure clean and organized. 
+-Fragments are useful when you want to render a group of elements without a parent element or component. 
+empty fragments:- <></>
+
+Fragment component :- <React.Fragment key={}></React.Fragment>
+ex:-  export default function App()
+				 { 
+					return ( 
+						<> <h1>Hello</h1> <h2>World</h2> </>
+					 );
+
+
+State in React:-
+****************
+- The state is a built-in object that is used to store data or information within the component.
+
+- state in react class component is "statefull" because the state can be stored inside the constructor of the class.
+- state in react functional component is "stateless" because state cannot be stored inside the function untill 
+	react version 16.8.
+	- after React v16.8 , the functional component becomes "statefull" because of  "HOOKS" concept.
+
+- state object is a mutable object in react js.
+-When a component's state changes, the component re-renders. 
+
+
+How to create a State in class component.
+******************************************
+-To define a state, you have to first declare a default set of values for defining the component's initial state. To do this, add a class constructor which assigns an initial state using this.state. The 'this.state' property can be rendered inside render() method.
+- state can be update by using a method called as "this.setState()".
+
+- class App extends React.Component {  
+ constructor() {  
+      super();        
+      this.state = { 
+		displayBio: true 
+		};  
+      }  
+      render() {  
+          return()     }  
+}  
+export default App;  
+
+
+How to create state in functional component:-
+********************************************
+-To add a state variable, you can call the useState Hook, which returns the current state and a function to update it.
+- SYNATX :-  const [ state , setState] = useState(0);
+	state - intitial value
+	setstate() - it is method to update the state.
+
+
+
+
+
+what is HOOKs?
+- Hooks are nothing but a simple functions which enables all the features of class component in functional components.
+
+	basics hooks are:-
+		1.useState()
+		2.useEffect()
+		3.useContext()
+
+useState() :- useState() is a hook used to store variables , data inside the functional component.
+- this hook  makes functional component from "stateless" to "statefull"
+synatx :- const [state , setState] = useState("Vamshi");
+			const [count , setCount] = useState(0);
+
+
+
+Props in react:-
+****************
+- props are nothing but "properties" which is an object in react used to share information(data)
+	from  parent component to child component.
+- These props are like attributes in html.
+
+ex:-  <Child username="Sam"/>
+
+- Props can pass data only from parent component to child component.
+- props are immutable object(cannot be changed).
+
+class based component :- In CBC , props is default object .
+
+functional based component :- In FBC , props is not defined defaultly.but we can use 
+like normal function parameters and arguments.
+
+destructuring the props:-
+************************
+let  obj = {
+	name:"sam",
+	age:24
+};
+let {name , age} = obj;
+clg(name);
+clg(age);
+
+- Destructuring  props in react makes the code easier to read and understand.
+
+
+Default Props :-
+****************
+In some cases  , we might want to provide default values for props in case they are not passed explicitly.
+
+synatx :-  const Child=()=>{
+				return(
+					//jsx return
+				)
+			}
+			export default Child;
+			Child.defaultProps={
+				username:"miller",
+				age:23
+			}
+
+- first preference will be given to props coming from parent component , if props are not passed from parent 
+	then it will take from defaultProps.
+
+PropTypes:-
+- PropTypes are simply a mechanism that ensures that the passed value for the props is of the correct data or not.
+- PropTypes allows developers to validate and ensure data integrity throught the application.
+- PropTypes is a library we should install in react application and we have to use it.
+ - npm install prop-types.
+
+ - Prop validation can be used to validate below datatypes:-
+	string , number , boolean , obejct , array , function etc...
+
+Props Children:-
+***************
+- Props children is a special type of prop that allows components to recieve and render other components or elements or variables.
+ex:- <Parent>
+		<Child1 username="sam">
+			<h1>Hello</h1>
+			<Child2/>
+		</Child1>
+		</Parent>
+
+props drilling:-
+****************
+- Props drilling is a process of passing data down through multiple components to react a child component.
+- Props drilling is a process of passing the data from parent component to child component.
+
+-Passing data through multiple components is not a good way od writing clean , reusable codes.
+
+- to avoid props drilling , we have 
+	-HOC(higher order components)
+	-ContextAPI
+	-Redux
+
+
+
+Conditional rendering in ReactJs:-
+**********************************
+- Conditional rendering in react js is a technique that allows developers to display different components or elements based on
+			"specific condition".
+- It is similar to  using javascript conditional statements.
+- Conditional rendering is a fundamental concept in react that helps create dynamic user interfaces(UI) that can adapt to changes 
+	in data and user interaction.
+-Conditional rendering often used in scenarios like data from API , showing or hiding  element,
+	toggling ,authentication and autherization login form , user profile , navigation etc...
+
+
+Note:- The ternary condition operator is a cleaner and more concise aleternative for if-else block.
+
+
+
+
+React Life Cycles(class based components):-
+*******************************************
+- The lifecycle of a React component is the series of phases that a component goes
+    through from its creation to its destruction.
+-Mainly there are three phases of a react components life cycles, they are
+      1.Mounting(birth)
+      2.Updating(growth)
+      3.UnMounting(death)
+Note: - These above life cycles are only for class based components.
+
+1.Mouting Phase :- This phase begins when a component is created and inserted on the DOM.
+                 - Mountin can happend only one time in a life.
+    methods of mounting phase are:-
+    1.constructor()
+    2.static getDerivedStateFromProps()
+    3.render()
+    4.componentDidMount()
+  
+  1.constructor():-This method is used to intialize the state of the component.
+
+  syntax:-         constructor(){
+                      super();
+                        this.state={
+                          name:""
+                        }
+                      }
+
+  2.static getDerivedStateFromProps() :- used to updating the state based on props value.
+                                        - it is used to update state from props value.
+                syntax :- static getDerivedStateFromProps(props,state){
+                                      return{
+                                        name:props
+                                      }
+                                      }
+  3.render() :- Responsible for rendering JSX and updating the DOM on the UI.
+              - among all the mouting methods "render()" method is mandatory.
+  
+  4.componentDidMount():-This method is used to make side effects to the component
+      such as make API calls , setTimout , setInterval , updating state etc..
+
+
+2.Updating Phase:-Updation is the phase where states and props of a component  are updated based on some user actions such as
+                      click , keypress , etc...
+                 - updation can happen multiple times.
+        update phase methods are:-
+        1.static getDerivedStateFromProps()
+        2.shouldComponentUpdate()
+        3.getSnapShotBeforeUpdate()
+        4.componentDidUpdate();
+
+  2.shouldComponentUpdate() :- this method defines whether the component should update or not based on  boolean values.
+                             - If it is true it will update component , or if it is false will not update the component.
+
+  3.getSnapShotBeforeUpdate() :- This method is used to store previous value of the state.
+
+  4.componentDidUpdate():-this method is used to take the updated value.
+
+3.UnMounting Phase :- This is the last phase where the component is removing/unmounting from the DOM.
+                    - this phase happens only once in a lifetime.
+          method:- 1.componentWillUnMount();
+    
+    componentWillUnMount() :- This method invoked only once, before the component is removing from the DOM.
+
+
+Hooks :-
+********
+-Hooks are nothing but simple javascript functions.
+-Hooks are methods which provides same features of class component to the functional component such as  state , side effects etc...
+
+
+basic Hooks:-
+1.useState()
+2.useEffect()
+3.useContext()
+
+Note:- every hook should begin with a word "use"
+- hooks uses camelcase letters.
+
+rules for using hooks in functional component:-
+***********************************************
+1.hooks should not be called inside any loops , conditional statements , nested components.
+2.hooks can be called inside another hooks.
+3.Hooks must be called at the top level of the component.
+
+1.useState():-
+-this hook is used to store / isolate the data/information within the component.
+
+syntax:- const [state , setState] = useState(0);
+
+				state - it stores the intitial value
+					state = 0;
+				setState - it is a method used to update the state.
+					setState(1000)
+
+2.useEffect():-
+- this hook is used to perform side effects sucha s making api calls , using time series called as settimeout ,setinterval ,document changes etc...
+syntax:- useEffect(callback function , dependencylist);
+		useEffect(()=>{},[]);
+
+case-1 :- without dependency
+			useEffect(()=>{});
+
+case-2:- with empty dependancy
+			useEffect(()=>{},[]);
+
+case -3:- with variable inside the dependancy
+		useEffect(()=>{},[variable]);
+
+Hooks in React:-
+****************
+-Hooks is a simple Javascript functions that we can use to isolate the reusable part from a functional based component.
+-Hooks introduced in React v16.8 onwards.
+-Hooks makes functional component as "statefull" components.
+
+basics hooks:-
+1.useState()
+2.useEffect()
+3.useContext()
+
+Note:- - every hook must begin with keyword called "use" and hooks name should be camel case letters.
+	ex: useState()
+- All the hooks given by react library.
+
+important rules of hooks:-
+**************************
+1.Never call a hooks inside a looping statement , conditions , nested components.
+
+ex:- function App(){
+	return ()=>{
+		useState();
+	}
+}
+
+2.Hooks should set at the top level of the component.
+ex:-   const App=()=>{
+	// hooks should be use here...
+			return(
+
+			)
+			}
+3.Only call Hooks from React functional components.
+4.never calls a hook from regular function.
+5.Hooks can call other hooks.
+
+
+1.useState():-
+- useState() hook in react is used to store or isolate the data inside a functional component.
+- syntax :-    const [state , setState] = React.useState("Sam");
+
+					State indicates intital value  , state= "Sam"
+					setState() is used to update the state value.
+ex:- import React, { useState } from 'react'
+
+const OneMoreExOnFBCstate = () => {
+    const [username , setUsername] = useState("Ram");
+  return (
+    <div>
+        <h1>{username}</h1>
+        <button onClick={()=>setUsername("Aleem")}>Change Name</button>
+    </div>
+  )
+}
+
+export default OneMoreExOnFBCstate
+
+
+2.useEffect():-
+- useEffect() hook that manages side effects in functional based component.
+- side effects such as making API request , to interact with browser API , asynchrinous opeations etc...
+
+syntax :-   useEffect(callback function , dependencies);
+	- callback function contains the side effect logics.
+
+ex:-  import React, { useEffect, useState } from 'react'
+
+const OneMoreExOnFBCstate = () => {
+    const [username , setUsername] = useState("Ram");
+    const [users , setUsers] = useState([]);
+    const [count , setCount]=useState(0);
+    console.log(users);
+    // useEffect(()=>{
+        // setUsername("Vaishnav")
+        // setTimeout(()=>{
+        //     setUsername("Vaishnav")
+        // },3000);
+        // document.title = "React State"
+
+    // })
+
+    // ! API calling
+    // useEffect(()=>{
+    //     window.fetch("https://api.github.com/users")
+    //     .then(res=>res.json().then(data=>{
+    //         // console.log(data);
+    //         setUsers(data);
+    //     })).catch(err=>console.log(err))
+    // },[]);
+
+    useEffect(()=>{
+        setInterval(()=>{
+            setCount(count+1);
+        },3000)
+    },[count])
+  return (
+    <div>
+        <h1>{username}</h1>
+        {
+            users.map((v,i)=>{
+                return <li key={i}>{v.login}</li>
+            })
+        }
+        {/* <button onClick={()=>setUsername("Aleem")}>Change Name</button> */}
+
+        <h1>{count}</h1>
+       
+    </div>
+  )
+}
+
+export default OneMoreExOnFBCstate
+
+
+3.useContext Api:-Context in react provides a way to pass data through a component tree without the need to 
+	prop-drill.
+- createContext()  is used to create a context to provide a data to a child component.
+- useContext() hook is used to consume the data from the global provider.
+
+ex:- import React, { useState } from "react";
+
+export const GlobalDataProvider = React.createContext();
+
+const ContextApi =(props)=>{
+    const [count ,setCount] = useState(0);
+    let changeValue = () =>{
+        setCount(count + 2);
+    }
+    return <GlobalDataProvider.Provider value={{users:["aleem" , "ankit" ,"sakshi" , "naveen" , "poorna"] 
+    , count , changeValue}}>
+        {props.children}
+    </GlobalDataProvider.Provider>
+}
+export default ContextApi;
+
+to access:-
+import React, { useContext } from 'react'
+import ContextEx3 from './ContextEx3'
+import { GlobalDataProvider } from './ContextApi'
+
+const ContextEx2 = () => {
+    let data = useContext(GlobalDataProvider);
+    console.log(data);
+  return (
+    <div>ContextEx2
+        <h1>{data.count}</h1>
+        <button onClick={data.changeValue}>Increment</button>
+        <hr />
+        <ContextEx3/>
+    </div>
+  )
+}
+
+export default ContextEx2
+
+
+Higher order components:-
+*************************
+- HOC accespt another component as an argument and returns new component.
+- HOC is also used to avoid props drilling.
+- HOC is used for code reusability.
+HIGHER ORDER COMPONENTS(HOC):- HOC are functions in react that take a "component as an argument" and return a "new component" with additional functionality.
+- A HOC is an advanced technique in react for reusing component logic.
+
+import React from 'react';
+
+const HOCEx = (DataGiver) =>{
+    class NewComp extends React.Component{
+        state={
+            count:0
+        }
+        handleClick=()=>{
+            this.setState({count:this.state.count+2})
+        }
+        render(){
+            return <DataGiver username="Shubham" count={this.state.count} handleClick={this.handleClick}>
+                
+            </DataGiver>
+        }
+    }
+    return NewComp;
+}
+
+export default HOCEx;
+
+
+
+Ref:-
+*****
+- Ref means references.
+-Ref is used to avoid re-renders and to target native(real) dom elements.
+-Refs are a function provided by React to access the DOM element and the React elements created in components. 
+-with one ref ,  we cannot target multiple dom elements.
+- with one ref we can target only one element.
+
+syntax:- in CBC -> React.createRef()
+         in FBC -> useRef()
+
+- ref should be avoided or it should not be used more in react other than necessary cases.
+
+
+Styling in React:-
+*******************
+ Styling in React
+  ****************
+  1.normal css :- create a file with .css extension and this file can be used for entire application.
+  ex:- globsl.css  
+   import "./global.css"
+   note:- this file can be linked to index.js instead of linking single components.
+
+
+  2.inline css :- inline css in react is like an object means css is given as an object to the individual jsx element.
+        ex:-  <p style={{color:"red",backgroundColor:"yellow"}}>Paragraph</p>
+  
+  3.module css:-A CSS module is a simple CSS file when it is imported every class name inside the css module
+  scoped locally to that component.
+  - module css is exported by defualt as a default export.
+  create module css file as follows :
+      navbar.module.css
+  -It will be imported inside the component as 
+   - import color from "./navbar.module.css"
+    - <div id={color.divBlock}></div>
+
+    how to apply:
+    *************
+    JSX element:-          <div className={color.app}> </div>
+                           <div id={color.app}> </div>
+
+    navbar.module.css:-
+
+    .app{
+      width:200px;
+      height:200px;
+      background-color:yellow;
+    }
+
+    #app{
+      width:200px;
+      height:200px;
+      background-color:yellow;
+    }
+     
+
+1.create a css file with extension file.module.css
+2. import css file in compoennt - import style from "./ file.module.css"
+3.className={style.class/id names}
+
+
+
+
+React Events:-
+**************
+-Synthetic Events
+
+- onclick -onClick
+- function demo(){}
+  onclick="demo()" - onClick={demo}
+- 
+React Events:-
+*************
+ - An event is an action that performed on the application .
+ - based on user action application will give response back to the user.
+ - for example mouseclick , over , submit , change etc...
+
+ - React events are called as "Syntetic events" which are similar to handling events 
+ in the DOM.
+ - there is quiet difference between react events & DOM events.
+  1. React events are named as "camelCase" instead of lowercase.
+  2.with JSX , a function is passed as the event handler instead of string.
+  3.In react , we cannot use "return fasle" to prevent the default behavios.
+  we must explicilty use preventDefault method.
+  ex:-  
+  function showMsg(){//statements}
+
+
+DOM event  in HTML:- 
+    <button onclick="showMsg()">Click</button>
+
+ Synthetic event in React:-
+    <button onClick={showMsg}>Click</button>
+
+
+Forms in React:-
+****************
+- Forms are used to collect the data from the users.
+
+- In React , we have two types of forms ,
+    1.Uncontrolled Forms
+    2.Controlled Forms
+  1.Uncontrolled forms:- These forms are controlled by DOM.
+  - Ref is used to collect the data from forms.
+
+  2.Controlled Forms :- These forms are controlled by state of an applications.
+  - onChange event  , value attribute , name attribute
+
+
+React Routing:-
+***************
+-Routing means navigation between one component to another component without reloading the pages.
+-React Router Dom library used for handling routing(navigation) in react js applications.
+-It allows us to create dynamic routes providing a seamless user experirnce by mapping various URLS to components.
+-It enables navigation in single page application without reloading the pages.
+
+- To work with routing we have to install a library called as "react-router-dom".
+- currently we are using react-router-dom v7.
+  - npm install react-router-dom@latest
+
+BrowserRouter :- it will provide navigation based on html5 hiostory api.
+
+
+Nested Routing:-
+
+
+code splitting:-
+
+
+CRUD Opeartions:-
+Create  - POST
+Read    - GET
+Update  - PUT
+Delete  - DELETE
+
+axios library :- needs to install -> npm install axios
+
+JSON -server :-  npm install json-server -g
+
+- bootstrap :-Bootstrap is a framework of css
+- Bootstrap contains pre-defined class names.
+- Bootstrap introduced by TWITTER in 2011.
+syntax :-  className="bg bg-primary"
+
+official website of bootstrap - https://getbootstrap.com/
+
+- npm install --save bootstrap@latest
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+JavaScript Logical questions:-
+*******************************
+11-11-2024:-
+1.Write a javascript program to find the maximum number in an array.[1,50,20,78]
+2.WAJP to check if a given string is palindrome or not."madam" , "sad" , "dad" ,"mom" ,"malayalam"
+3.WAJP to reverse a string.
+4.WAJP function that takes an array of elements and returns only even numbers.
+5.WAJP to check if the number is prime number or not. (number is divided by 1 or by itself).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

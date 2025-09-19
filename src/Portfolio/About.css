@@ -1,0 +1,51 @@
+aside{
+    height: fit-content;
+    height: max-content;
+    margin-top: 100px;
+}
+sidebar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    margin: 70px 150px 50px;
+    
+}
+.left{
+    text-align: center;
+    width: 550px;
+}
+.left > .sec{
+    text-align: justify;
+}
+.UserName{
+    margin: 0px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.right > img{
+    border-radius: 50%;
+    padding: 0px 20px;
+}
+.btn > a > button{
+    background-color: rgb(255, 115, 0);
+    height: 30px;
+    width: 150px;
+    margin: 40px 25px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+}
+.btn > a > button:hover{
+    background-color: rgba(255, 255, 255, 0);
+    color: rgb(255, 115, 0);
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.left >p{
+    text-align: center;
+}
+.left > .UserName{
+    margin-bottom: 10px;
+    font-size: 30px;
+}

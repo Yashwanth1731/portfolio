@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: rgba(111, 219, 111, 0.577);
+    padding: 0px;
+    margin: 0px;
+    font-family: "Roboto", sans-serif;
+     font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+span{
+    color: red;
+}
+pre{
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: -1px;
+    color: rgba(0, 0, 0, 0.511);
+}
